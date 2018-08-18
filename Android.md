@@ -1,6 +1,5 @@
-//---------------------------------------------------------------
-&&&& CMD
-//---------------------------------------------------------------
+# Cmd
+
 su
 
 => disable log
@@ -26,45 +25,32 @@ getprop
 
 cat /proc/bootprof
 
-//---------------------------------------------------------------
-//---------------------------------------------------------------
+# Service manager and system service
 frameworks\native\cmds\servicemanager
 
 frameworks\base\services\core\java\com\android\server\SystemService.java
 frameworks\base\services\core\java\com\android\server\SystemServiceManager.java
 
-//---------------------------------------------------------------
-&&&& Permission controller
-//---------------------------------------------------------------
+# Permission controller
 frameworks/base/services/core/java/com/android/server/am/ActivityManagerService.java 
   ServiceManager.addService("permission", new PermissionController(this));
   
 frameworks/base/core/java/android/app/ActivityManager.java
   checkComponentPermission
   
-//---------------------------------------------------------------
-//---------------------------------------------------------------
+# Android Make
 include $(BUILD_EXECUTABLE)
 include $(BUILD_NATIVE_TEST)
 
-//---------------------------------------------------------------
-//---------------------------------------------------------------
-K:\android\dev-o1.mp5-mt8167\alps\external\v4l2_codec2\vda
-
-//---------------------------------------------------------------
-//---------------------------------------------------------------
+# Nuplayer
 Nuplayer was introduced in android lollipop to get good experience while watching online 
 videos but it was buggy in lollipop but has been made stable in marshmallow. In android Oreo 
 the switching option between Awesome Player and NuPlayer is removed and enabled NuPlayer by default.
 
-//---------------------------------------------------------------
-//---------------------------------------------------------------
-=> SW opengl
+# SW opengl
 /mfs/mtkslt0315/mtk01538/android/marvin/marvin-src/frameworks/native/opengl/libagl
 
-//---------------------------------------------------------------
-&&&&
-//---------------------------------------------------------------
+# 模擬器
 模擬器的執行環境
     emulator -avd <avd_name> [-<option> [<value>]]... [-<qemu args>]
 預設核心在
@@ -74,13 +60,14 @@ the switching option between Awesome Player and NuPlayer is removed and enabled 
 執行模擬器命令
     $ ./out/host/linux-x86/bin/emulator -shell
 
+# Java
 1.framework.jar
 2.core.jar
 3.ext.jar
 4.frameworks-res.apk
 1 + 2 + 3 對應到的原始碼在 framework/base/Android.mk 檔案中定義
 
-
+# Android API
 Android 的 API 層級結構包含下列
 1. Java 標準 API (java 套件) => libcore
 2. Java 延伸 API (javax 套件) => libcore
