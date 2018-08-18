@@ -4,15 +4,15 @@ gcc --v
 binutils => as –v
 glib 
 
-gcc count.c => produce a.out
-gcc -o count count.c => produce executeable file count
-gcc -c count.c => only compilation to count.o
-gcc -S 
-gcc -E count.c => show precompile result to standard output
-gcc -g
-gcc -I/usr/include test.c	(-Idirname)
-gcc -L/lib test.c	(-Ldirname)
-gcc -lm test.c	(-lLibname  libm.a)
+* gcc count.c => produce a.out
+* gcc -o count count.c => produce executeable file count
+* gcc -c count.c => only compilation to count.o
+* gcc -S
+* gcc -E count.c => show precompile result to standard output
+* gcc -g
+* gcc -I/usr/include test.c	(-Idirname)
+* gcc -L/lib test.c	(-Ldirname)
+* gcc -lm test.c	(-lLibname  libm.a)
 
 ld-linux.so.X => program loader, use this loader to load other library
 
