@@ -9,7 +9,8 @@ du -sh
 pushd .
 popd
 
-# type ls	(列出ls是外部指令或內部指令)
+==>
+type ls	(列出ls是外部指令或內部指令)
 
 ==> tee
 armq make | tee ~/test.log | more
