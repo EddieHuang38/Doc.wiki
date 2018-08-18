@@ -57,6 +57,16 @@ sed '/pattern to match/d' ./infile
 ==> shutdown
 sudo shutdown -h now
 
+## Network
+
 route add -net 10.1.1.0 netmask 255.255.255.0 gw 10.1.1.2 dev eth0
 
+mount -t nfs 192.168.0.32:/nfsroot /mnt
+
+/etc/xinet.d/telnet
+             tftp
+service nfs start
+service nfs restart
+
+ifconfig eth0 hw ether 00:xx:xx:xx:xx:xx
 
